@@ -185,7 +185,7 @@ function App() {
               transition={{ duration: 0.7, delay: 0.1, ease: "easeOut" }}
               className="relative mx-auto w-full max-w-[min(760px,92vw)] lg:mx-0 lg:max-w-none lg:justify-self-end"
             >
-              <div className="h-[min(72vh,760px)] min-h-[560px] overflow-hidden rounded-lg border border-white/25 bg-charcoal p-5 text-ivory shadow-2xl shadow-charcoal/30 sm:p-6 lg:min-h-[520px]">
+              <div className="min-h-[560px] overflow-hidden rounded-lg border border-white/25 bg-charcoal p-5 text-ivory shadow-2xl shadow-charcoal/30 sm:p-6 lg:min-h-[520px]">
                 <div className="flex h-full flex-col justify-between rounded-md border border-ivory/15 bg-[linear-gradient(145deg,rgba(245,241,234,0.08),rgba(200,155,60,0.12))] p-6 sm:p-8 xl:p-8 2xl:p-10">
                   <div>
                     <div className="flex items-center justify-between">
