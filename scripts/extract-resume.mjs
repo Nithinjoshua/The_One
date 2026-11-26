@@ -43,8 +43,8 @@ const resume = {
   email: "nithinjoshua@gmail.com",
   phone: "9345759419",
   socials: [
-    { label: "GitHub", href: "#", kind: "github" },
-    { label: "LinkedIn", href: "#", kind: "linkedin" }
+    { label: "GitHub", href: "https://github.com/Nithinjoshua", kind: "github" },
+    { label: "LinkedIn", href: "https://www.linkedin.com/in/nithin-joshua-j-5a9a69333/", kind: "linkedin" }
   ],
   summary:
     "Computer Science and Engineering student specializing in AI and ML, building accessible products, web experiences, and practical systems with a strong foundation in C, C++, Python, and frontend technologies.",

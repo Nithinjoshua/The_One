@@ -11,12 +11,12 @@ export const resumeData = {
   "socials": [
     {
       "label": "GitHub",
-      "href": "#",
+      "href": "https://github.com/Nithinjoshua",
       "kind": "github"
     },
     {
       "label": "LinkedIn",
-      "href": "#",
+      "href": "https://www.linkedin.com/in/nithin-joshua-j-5a9a69333/",
       "kind": "linkedin"
     }
   ],
