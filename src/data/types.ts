@@ -16,6 +16,8 @@ export type Project = {
   stack: string[];
   metric: string;
   description: string;
+  shortDescription: string;
+  repositoryLink?: string;
 };
 
 export type Education = {
@@ -27,8 +29,13 @@ export type Education = {
 
 export type Achievement = {
   label: string;
-  value: number;
-  suffix: string;
+  value: string;
+};
+
+export type CodingProfile = {
+  label: string;
+  href: string;
+  detail: string;
 };
 
 export type Experience = {
@@ -48,6 +55,7 @@ export type ResumeData = {
   email: string;
   phone: string;
   socials: SocialLink[];
+  codingProfiles: CodingProfile[];
   summary: string;
   highlights: string[];
   skills: SkillGroup[];
